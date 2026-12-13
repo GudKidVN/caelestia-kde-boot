@@ -1,0 +1,15 @@
+[Unit]
+Description=Caelestia login transition overlay
+After=plasma-kwin_wayland.service plasma-kwin_x11.service
+Before=plasma-plasmashell.service
+
+[Service]
+Type=simple
+Environment=QML_XHR_ALLOW_FILE_READ=1
+ExecStartPre=/bin/sh -c 'rm -f %t/caelestia-ready; sed "s#@READY@#%t/caelestia-ready#" %h/.local/share/caelestia-boot/fade.qml > %t/caelestia-fade.qml'
+ExecStart=@QML@ %t/caelestia-fade.qml
+RuntimeMaxSec=60
+Restart=no
+
+[Install]
+WantedBy=plasma-workspace.target

@@ -1,0 +1,12 @@
+[Unit]
+Description=Caelestia login transition: wait for the shell
+Wants=caelestia-fade.service
+After=caelestia-fade.service
+
+[Service]
+Type=simple
+ExecStart=%h/.local/share/caelestia-boot/wait-ready.sh %t/caelestia-ready
+RuntimeMaxSec=60
+
+[Install]
+WantedBy=plasma-workspace.target

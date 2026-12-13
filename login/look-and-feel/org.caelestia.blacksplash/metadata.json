@@ -1,0 +1,13 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            { "Name": "Caelestia boot theme" }
+        ],
+        "Description": "Plain black splash screen (no logo) used before the Caelestia fade-in",
+        "Id": "org.caelestia.blacksplash",
+        "License": "GPL-2.0+",
+        "Name": "Caelestia Black Splash",
+        "Version": "1.0"
+    }
+}

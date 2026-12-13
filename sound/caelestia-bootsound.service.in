@@ -1,0 +1,15 @@
+[Unit]
+Description=Caelestia KDE boot sound (starts the Plymouth animation in sync)
+After=sound.target alsa-restore.service
+Wants=sound.target
+Before=plymouth-quit.service
+ConditionPathExists=/usr/share/caelestia-boot/boot-full.wav
+
+[Service]
+Type=oneshot
+TimeoutStartSec=20
+ExecStartPre=-/usr/bin/plymouth update --status=caelestia-go
+ExecStart=-/usr/bin/aplay -q -D @DEV@ /usr/share/caelestia-boot/boot-full.wav
+
+[Install]
+WantedBy=multi-user.target

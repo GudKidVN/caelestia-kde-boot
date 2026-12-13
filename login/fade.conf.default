@@ -1,0 +1,7 @@
+# Caelestia login transition settings (shell syntax). Applies on next login.
+# Command that succeeds once the shell is running. Default: the Quickshell process exists.
+READY_CMD='pgrep -x quickshell >/dev/null || pgrep -x qs >/dev/null'
+# Extra wait after READY_CMD succeeds, so the shell has time to draw its first frame (milliseconds).
+SETTLE_MS=1500
+# Give up waiting and reveal anyway after this many seconds.
+MAX_WAIT_S=25

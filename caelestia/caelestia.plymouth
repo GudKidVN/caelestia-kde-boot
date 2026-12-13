@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=Caelestia
+Description=Caelestia KDE text-to-logo intro with spin-out, for Plymouth
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/caelestia
+ScriptFile=/usr/share/plymouth/themes/caelestia/caelestia.script
