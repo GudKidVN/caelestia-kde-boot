@@ -40,7 +40,7 @@ Video có tiếng nằm ở [`docs/boot-preview.mp4`](docs/boot-preview.mp4).
 Clone repo và chạy các phần bạn muốn theo đúng thứ tự dưới đây.
 
 ```bash
-git clone https://github.com/<ten-ban>/caelestia-kde-boot.git
+git clone https://github.com/GudKidVN/caelestia-kde-boot.git
 cd caelestia-kde-boot
 ```
 

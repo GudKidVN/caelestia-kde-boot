@@ -40,7 +40,7 @@ A video with sound is in [`docs/boot-preview.mp4`](docs/boot-preview.mp4).
 Clone the repo and run the parts you want, in this order.
 
 ```bash
-git clone https://github.com/<your-user>/caelestia-kde-boot.git
+git clone https://github.com/GudKidVN/caelestia-kde-boot.git
 cd caelestia-kde-boot
 ```
 
